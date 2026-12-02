@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>GBA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="GBA">
+<meta name="format-detection" content="telephone=no">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app" class="port">
+
+  <div id="topbar">
+    <label class="btn" id="romLabel">Cargar ROM<input type="file" id="romInput"></label>
+    <button class="btn" id="btnPause" type="button">Pausa</button>
+    <button class="btn" id="btnReset" type="button">Reiniciar</button>
+    <button class="btn" id="btnSound" type="button">Sonido: sí</button>
+    <button class="btn" id="btnPixel" type="button">Pixelado: no</button>
+    <span id="title"></span>
+    <span id="fps"></span>
+  </div>
+
+  <div id="stage">
+    <div id="screenwrap">
+      <canvas id="screen" width="240" height="160"></canvas>
+      <div id="msg">Toca <b>Cargar ROM</b> y elige un archivo <b>.gba</b></div>
+    </div>
+
+    <div class="side" id="leftSide">
+      <div class="pad">
+        <div class="shoulder" data-key="L" id="kL">L</div>
+        <div class="dpad" data-key="DPAD" id="dpad">
+          <span class="arr up" id="aUp">&#9650;</span>
+          <span class="arr down" id="aDown">&#9660;</span>
+          <span class="arr left" id="aLeft">&#9664;</span>
+          <span class="arr right" id="aRight">&#9654;</span>
+        </div>
+        <div class="pill" data-key="SELECT" id="kSelect">SELECT</div>
+      </div>
+    </div>
+
+    <div class="side" id="rightSide">
+      <div class="pad">
+        <div class="shoulder" data-key="R" id="kR">R</div>
+        <div class="round btnA" data-key="A" id="kA">A</div>
+        <div class="round btnB" data-key="B" id="kB">B</div>
+        <div class="pill" data-key="START" id="kStart">START</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="js/util.js"></script>
+<script src="js/core.js"></script>
+<script src="js/arm.js"></script>
+<script src="js/thumb.js"></script>
+<script src="js/mmu.js"></script>
+<script src="js/io.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/video.js"></script>
+<script src="js/video/software.js"></script>
+<script src="js/irq.js"></script>
+<script src="js/keypad.js"></script>
+<script src="js/sio.js"></script>
+<script src="js/savedata.js"></script>
+<script src="js/gpio.js"></script>
+<script src="js/gba.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
